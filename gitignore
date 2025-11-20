@@ -1,0 +1,28 @@
+## Ignorar carpetas de Visual Studio
+.vs/
+bin/
+obj/
+packages/
+
+## Ignorar archivos de usuario
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignorar archivos de compilación
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+
+## Ignorar archivos de NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Ignorar archivos temporales
+*.tmp
+*.log
+*.cache
