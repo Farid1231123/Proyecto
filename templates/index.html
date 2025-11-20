@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuniServicios - Plataforma de Trámites Municipales</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <div id="login-page" class="login-page">
+    <div class="login-card">
+        <div class="login-header">
+          <span class="login-icon">🏛️</span>
+          <h1>MuniServicios</h1>
+          <p>Plataforma de Trámites de Huancayo</p>
+        </div>
+        
+        <form id="login-form" class="login-form">
+          <div class="login-input-group">
+            <span class="login-input-icon"><i class="fa fa-id-card"></i></span>
+            <input type="text" id="login-dni" name="dni" placeholder="Tu número de DNI" required class="login-input">
+          </div>
+          
+          <div class="login-input-group">
+            <span class="login-input-icon"><i class="fa fa-lock"></i></span>
+            <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required class="login-input">
+          </div>
+          
+          <div>
+            <button type="submit" class="btn-login">
+              <i class="fa fa-sign-in-alt"></i>
+              Ingresar
+            </button>
+          </div>
+        </form>
+      </div>
+  </div>
+
+  <div id="dashboard-container" class="hidden min-h-screen bg-gray-100">
+    
+    <header class="dashboard-header">
+      <div class="container">
+        <div class="dashboard-nav">
+          <div class="brand-logo">
+            <span class="text-3xl text-white">🏛️</span>
+            <h1>MuniServicios Huancayo</h1>
+          </div>
+          <div class="user-menu">
+            <span id="user-name" class="font-medium text-white">Usuario</span>
+            <button id="logout-button" class="ml-4">
+              <i class="fa fa-sign-out-alt"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container dashboard-main">
+      
+      <div class="tabs-navigation">
+        <nav id="dashboard-tabs" aria-label="Tabs"></nav>
+      </div>
+
+      <div id="dashboard-content">
+        </div>
+
+    </main>
+  </div>
+  
+  <div id="loader" class="loader-backdrop hidden">
+      <div class="loader-spinner"></div>
+      <p>Procesando...</p>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

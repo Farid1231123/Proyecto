@@ -1,0 +1,426 @@
+/* ===========================================
+   STYLE.CSS v2.0 - CON PSICOLOGÍA DE COLORES
+   =========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --color-primario: #0F4C81;
+    --color-primario-oscuro: #0a3a66;
+    --color-secundario: #1E90FF;
+    --color-exito: #22c55e;
+    --color-exito-oscuro: #16a34a;
+    --color-advertencia: #f59e0b;
+    --color-peligro: #ef4444;
+    --color-fondo: #f3f4f6;
+    --color-tarjeta: #ffffff;
+    --color-texto: #1f2937;
+    --color-texto-sec: #4b5563;
+    --color-borde: #e5e7eb;
+    --shadow: 0 1px 3px rgba(0,0,0,0.1);
+    --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+}
+body {
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Login --- */
+#login-page {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--color-secundario) 0%, var(--color-primario) 100%);
+    padding: 1rem;
+    /* Por defecto, SÍ se muestra */
+    animation: fadeIn 0.5s ease-in-out;
+}
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 1rem;
+    background: var(--color-tarjeta);
+    padding: 2.5rem 2rem;
+    box-shadow: var(--shadow-lg);
+}
+.login-header { text-align: center; }
+.login-icon {
+    font-size: 3.5rem;
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+.login-header h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--color-texto);
+}
+.login-header p {
+    font-size: 1.1rem;
+    color: var(--color-texto-sec);
+    margin-top: 0.25rem;
+}
+#login-form { margin-top: 2rem; }
+.login-input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.login-input-icon {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 0.75rem;
+    color: var(--color-texto-sec);
+}
+.login-input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 0.5rem;
+    box-shadow: var(--shadow);
+    transition: all 0.2s ease-in-out;
+}
+.login-input:focus {
+    outline: none;
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.2);
+}
+.btn-login {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    background-color: var(--color-primario);
+    box-shadow: 0 4px 6px rgba(15, 76, 129, 0.2);
+    transition: all 0.3s ease;
+}
+.btn-login:hover {
+    background-color: var(--color-primario-oscuro);
+    box-shadow: 0 6px 12px rgba(15, 76, 129, 0.3);
+}
+.btn-login i { margin-right: 0.75rem; }
+
+/* --- Dashboard --- */
+.dashboard-header {
+    background-color: var(--color-primario);
+    box-shadow: var(--shadow-lg);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+}
+.dashboard-nav {
+    display: flex;
+    height: 4rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.brand-logo h1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+}
+.user-menu { display: flex; align-items: center; }
+.user-menu #user-name {
+    font-weight: 500;
+    color: white;
+    margin-right: 1rem;
+}
+#logout-button {
+    background: var(--color-peligro);
+    color: white;
+    border: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+#logout-button:hover { background: #c13e3e; }
+
+.dashboard-main { padding: 2rem 0; }
+.tabs-navigation {
+    background: var(--color-tarjeta);
+    border-radius: 0.5rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--color-borde);
+}
+#dashboard-tabs {
+    display: flex;
+    padding: 0.5rem;
+}
+.dashboard-tab-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 3px solid transparent;
+    font-weight: 600;
+    color: var(--color-texto-sec);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.2s ease-in-out;
+}
+.dashboard-tab-link:hover {
+    background-color: var(--color-fondo);
+    color: var(--color-primario-oscuro);
+}
+.dashboard-tab-link.active {
+    color: var(--color-primario);
+    border-bottom-color: var(--color-primario);
+}
+.dashboard-tab-link i { margin-right: 0.5rem; }
+.tab-content.hidden { display: none; }
+
+/* --- Tarjetas y Formularios del Dashboard --- */
+.card {
+    background: var(--color-tarjeta);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    animation: fadeIn 0.4s ease;
+}
+.card-header {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primario);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--color-borde);
+}
+.step-header {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-secundario);
+    margin-bottom: 1rem;
+}
+.form-group { margin-bottom: 1.25rem; }
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--color-texto-sec);
+}
+.form-input, .form-select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 0.5rem;
+    box-shadow: var(--shadow);
+    transition: all 0.2s;
+}
+.form-input:focus, .form-select:focus {
+    outline: none;
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.2);
+}
+.btn {
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow);
+}
+.btn-primario {
+    background: var(--color-primario);
+    color: white;
+}
+.btn-primario:hover { background: var(--color-primario-oscuro); }
+.btn-exito {
+    background: var(--color-exito);
+    color: white;
+}
+.btn-exito:hover { background: var(--color-exito-oscuro); }
+
+/* --- Loader y Animaciones --- */
+/* ¡¡ESTA ES LA CLASE QUE HACE EL CAMBIO DE PANTALLA!! */
+.hidden { display: none !important; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.loader-backdrop {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; z-index: 1000;
+}
+.loader-spinner {
+    border: 6px solid var(--color-borde);
+    border-top: 6px solid var(--color-primario);
+    border-radius: 50%; width: 50px; height: 50px;
+    animation: spin 1s linear infinite;
+}
+.loader-backdrop p { 
+    margin-top: 1rem; font-size: 1.1rem; 
+    font-weight: 500; color: var(--color-primario-oscuro); 
+}
+@keyframes spin { 
+    0% { transform: rotate(0deg); } 
+    100% { transform: rotate(360deg); } 
+}
+
+/* --- Estilos de Tablas (Para Admin) --- */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-borde);
+    border-radius: 0.5rem;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+.table th, .table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+.table th {
+    background-color: var(--color-fondo);
+    color: var(--color-texto-sec);
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+}
+.table tr:last-child td {
+    border-bottom: none;
+}
+.table tr:hover {
+    background-color: var(--color-fondo);
+}
+
+/* --- Insignias de Estado (Psicología de Color) --- */
+.status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px; /* pill */
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+.status-PENDIENTE_PAGO, .status-EN_EVALUACION, .status-ciudadano {
+    background-color: #fef3c7; /* yellow-100 */
+    color: #a16207; /* yellow-700 */
+}
+.status-APROBADO, .status-admin {
+    background-color: #dcfce7; /* green-100 */
+    color: #15803d; /* green-700 */
+}
+.status-OBSERVADO, .status-RECHAZADO {
+    background-color: #fee2e2; /* red-100 */
+    color: #b91c1c; /* red-700 */
+}
+
+/* --- Deudas (Tomado de la v1) --- */
+.deuda-item, .sunat-item {
+    background: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+}
+.deuda-item.clickable { cursor: pointer; transition: background-color 0.2s; }
+.deuda-item.clickable:hover { background-color: #e5e7eb; }
+.deuda-item.vencida { border-left: 4px solid var(--color-peligro); }
+.deuda-item:not(.vencida) { border-left: 4px solid var(--color-exito); }
+.deuda-header { display: flex; justify-content: space-between; font-weight: 600; font-size: 1.1rem; }
+.deuda-tipo { color: var(--color-primario); }
+.deuda-total { color: var(--color-texto); }
+.deuda-detalle { font-size: 0.9rem; color: var(--color-texto-sec); margin-top: 0.5rem; }
+.deuda-interes { color: var(--color-peligro); font-weight: 500; }
+.total-general {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--color-borde);
+    font-size: 1.3rem;
+    text-align: right;
+    color: var(--color-primario);
+}
+
+/* --- Estilos del Asistente de IA --- */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 70vh; /* Altura del chat */
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid var(--color-borde);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+.chat-log {
+    flex-grow: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    background-color: var(--color-fondo);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.chat-message {
+    display: flex;
+    max-width: 80%;
+    animation: fadeIn 0.3s ease;
+}
+.chat-bubble {
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+}
+.chat-message.user {
+    align-self: flex-end; /* A la derecha */
+}
+.chat-message.user .chat-bubble {
+    background-color: var(--color-primario);
+    color: white;
+    border-bottom-right-radius: 0.25rem;
+}
+.chat-message.ai {
+    align-self: flex-start; /* A la izquierda */
+}
+.chat-message.ai .chat-bubble {
+    background-color: var(--color-tarjeta);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    border-bottom-left-radius: 0.25rem;
+}
+.chat-input-form {
+    display: flex;
+    gap: 0.5rem;
+    padding: 1rem;
+    border-top: 1px solid var(--color-borde);
+    background: var(--color-tarjeta);
+}
+.chat-input-form .form-input {
+    flex-grow: 1;
+}
+.chat-input-form .btn {
+    width: 50px; /* Ancho fijo para el botón */
+}
