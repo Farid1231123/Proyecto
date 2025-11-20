@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+aiosqlite
+jinja2
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+google-generativeai
+httpx
+pydantic[email]
+python-dotenv
